@@ -3,8 +3,8 @@
 /clip_features_ucf_crime/*
 !/clip_features_ucf_crime/.gitkeep
 
-/data/*
-!/data/.gitkeep
+/ucf-crime/*
+!/ucf-crime/.gitkeep
 
 # Python temporary files
 __pycache__/
