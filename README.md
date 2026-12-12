@@ -2,7 +2,7 @@
 
 ## Overview
 
-This repository provides an unofficial PyTorch implementation of LAS-VAD, introduced in [Weakly Supervised Video Anomaly Detection with Anomaly-Connected Components and Intention](https://arxiv.org/abs/2603.00550) (CVPR 2026).
+This repository provides an unofficial PyTorch implementation of LAS-VAD, introduced in [Weakly Supervised Video Anomaly Detection with Anomaly-Connected Components and Intention](https://openaccess.thecvf.com/content/CVPR2026/papers/Wang_Weakly_Supervised_Video_Anomaly_Detection_with_Anomaly-Connected_Components_and_Intention_CVPR_2026_paper.pdf) (CVPR 2026).
 
 LAS-VAD incorporates intention-aware representations and anomaly-connected components for weakly supervised video anomaly detection and temporal localization. This repository includes CLIP feature extraction, training, evaluation, and inference on the UCF-Crime dataset.
 
