@@ -164,30 +164,6 @@ python plot_pt.py results/Explosion008_scores.pt
 
 The temporal interpretation of the scores must account for the feature extraction sampling rate of 8 FPS.
 
-The example anomaly score tensor is available in [Explosion008_scores.pt](results/Explosion008_scores.pt).
-
-To generate a PNG visualization for the README, assuming one score per sampled frame, run:
-
-```bash
-python - <<'PY'
-import torch
-import numpy as np
-import matplotlib.pyplot as plt
-
-scores = torch.load('results/Explosion008_scores.pt', map_location='cpu', weights_only=True)
-scores = scores.detach().numpy().flatten()
-time = np.arange(len(scores)) / 8
-plt.figure(figsize=(12, 4))
-plt.plot(time, scores, linewidth=1.8)
-plt.xlabel('Time (seconds)')
-plt.ylabel('Anomaly score')
-plt.title('Anomaly Scores - Explosion008_x264')
-plt.grid(alpha=0.25)
-plt.tight_layout()
-plt.savefig('results/Explosion008_scores.png', dpi=300)
-PY
-```
-
 <!-- Uncomment after generating and committing the PNG:
 ![Predicted anomaly scores for Explosion008_x264](results/Explosion008_scores.png)
 -->
