@@ -1,0 +1,11 @@
+# LAS-VAD / UCF-Crime project dependencies
+# Install a CUDA-compatible PyTorch build for GPU training (see PyTorch instructions).
+torch
+transformers
+numpy
+opencv-python
+Pillow
+scikit-learn
+scipy
+matplotlib
+

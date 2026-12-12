@@ -1,0 +1,7 @@
+Frame-level ROC-AUC: 0.847981 (84.80%)
+Evaluated videos: 290/290
+Missing videos: 0
+Evaluated frames: 1112232
+Anomalous frames: 84186
+Feature FPS: 8
+Original FPS: 30

@@ -1,0 +1,15 @@
+/squaretop/gscratch/rquinter/datasets/ucf-crime/Abuse
+/squaretop/gscratch/rquinter/datasets/ucf-crime/Arrest
+/squaretop/gscratch/rquinter/datasets/ucf-crime/Arson
+/squaretop/gscratch/rquinter/datasets/ucf-crime/Assault
+/squaretop/gscratch/rquinter/datasets/ucf-crime/Burglary
+/squaretop/gscratch/rquinter/datasets/ucf-crime/Explosion
+/squaretop/gscratch/rquinter/datasets/ucf-crime/Fighting
+/squaretop/gscratch/rquinter/datasets/ucf-crime/RoadAccidents
+/squaretop/gscratch/rquinter/datasets/ucf-crime/Robbery
+/squaretop/gscratch/rquinter/datasets/ucf-crime/Shooting
+/squaretop/gscratch/rquinter/datasets/ucf-crime/Shoplifting
+/squaretop/gscratch/rquinter/datasets/ucf-crime/Stealing
+/squaretop/gscratch/rquinter/datasets/ucf-crime/Vandalism
+/squaretop/gscratch/rquinter/datasets/ucf-crime/Training_Normal_Videos_Anomaly
+/squaretop/gscratch/rquinter/datasets/ucf-crime/Testing_Normal_Videos
