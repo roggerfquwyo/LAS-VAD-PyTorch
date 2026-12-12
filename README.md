@@ -173,7 +173,6 @@ The temporal interpretation of the scores must account for the feature extractio
 **Weakly Supervised Video Anomaly Detection with Anomaly-Connected Components and Intention.** CVPR 2026.
 
 - [Original paper (CVPR)](https://openaccess.thecvf.com/content/CVPR2026/papers/Wang_Weakly_Supervised_Video_Anomaly_Detection_with_Anomaly-Connected_Components_and_Intention_CVPR_2026_paper.pdf)
-- [arXiv](https://arxiv.org/abs/2603.00550)
 
 Please cite the original paper when using this implementation in academic research.
 
